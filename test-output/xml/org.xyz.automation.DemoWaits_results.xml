@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Test"
+           tests="1"
+           failures="0"
+           errors="0"
+           skipped="0"
+           time="7.682">
+    <properties></properties>
+
+
+
+            <testcase
+                name="registrationFunctionality"
+                time="7.682"
+                classname="org.xyz.automation.DemoWaits">
+            </testcase>
+</testsuite>

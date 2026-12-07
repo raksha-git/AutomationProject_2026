@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Test"
+           tests="2"
+           failures="0"
+           errors="0"
+           skipped="0"
+           time="11.698">
+    <properties></properties>
+
+
+
+            <testcase
+                name="handleFrames"
+                time="3.353"
+                classname="org.xyz.automation.HandleAlertsFrames">
+            </testcase>
+            <testcase
+                name="handleAlerts"
+                time="8.345"
+                classname="org.xyz.automation.HandleAlertsFrames">
+            </testcase>
+</testsuite>

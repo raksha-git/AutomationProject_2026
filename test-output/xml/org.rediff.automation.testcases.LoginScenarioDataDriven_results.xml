@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Default test"
+           tests="2"
+           failures="0"
+           errors="0"
+           skipped="0"
+           time="0.448">
+    <properties></properties>
+
+
+
+            <testcase
+                name="tc01_validate_login_functionality_valid_credentials"
+                time="0.196"
+                classname="org.rediff.automation.testcases.LoginScenarioDataDriven">
+            </testcase>
+            <testcase
+                name="tc01_validate_login_functionality_valid_credentials"
+                time="0.252"
+                classname="org.rediff.automation.testcases.LoginScenarioDataDriven">
+            </testcase>
+</testsuite>

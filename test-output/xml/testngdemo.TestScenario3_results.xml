@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Test"
+           tests="5"
+           failures="0"
+           errors="0"
+           skipped="0"
+           time="0.008">
+    <properties></properties>
+
+
+
+            <testcase
+                name="sixth_testcase"
+                time="0.001"
+                classname="testngdemo.TestScenario3">
+            </testcase>
+            <testcase
+                name="first_testcase"
+                time="0.004"
+                classname="testngdemo.TestScenario3">
+            </testcase>
+            <testcase
+                name="third_testcase"
+                time="0.001"
+                classname="testngdemo.TestScenario3">
+            </testcase>
+            <testcase
+                name="fourth_testcase"
+                time="0.001"
+                classname="testngdemo.TestScenario3">
+            </testcase>
+            <testcase
+                name="fifth_testcase"
+                time="0.001"
+                classname="testngdemo.TestScenario3">
+            </testcase>
+</testsuite>
